@@ -1,0 +1,86 @@
+:root {
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #e5edf7;
+  background: #07111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #07111f;
+  --surface: #0d1b2a;
+  --surface-light: #122438;
+  --border: #20364b;
+  --text: #a9bbce;
+  --text-h: #f3f7fc;
+  --accent: #4ed8ff;
+  --success: #3bd78b;
+  --warning: #f2b544;
+  --danger: #f4657c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  text-align: left;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text-h);
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.7;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+input {
+  color: var(--text-h);
+}
+
+a {
+  color: var(--accent);
+}
+
+::selection {
+  background: #164e63;
+  color: white;
+}
