@@ -1,0 +1,225 @@
+[ {
+  "index" : 0,
+  "timestamp" : 1791882680592,
+  "url" : "GENESIS",
+  "prediction" : "GENESIS",
+  "phishingProbability" : 0.0,
+  "previousHash" : "0",
+  "hash" : "e4871056a6a57d712d8497bf8c693d67e8c77b50fe0d5b67248c4684ca3018fd"
+}, {
+  "index" : 1,
+  "timestamp" : 1791882895580,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "e4871056a6a57d712d8497bf8c693d67e8c77b50fe0d5b67248c4684ca3018fd",
+  "hash" : "19367f595b2ed01ede118975ea80ea03284bb20a3e7d07a1766ef697b506eb8b"
+}, {
+  "index" : 2,
+  "timestamp" : 1791884309967,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "19367f595b2ed01ede118975ea80ea03284bb20a3e7d07a1766ef697b506eb8b",
+  "hash" : "a84d527ce4c1d2a6e30ec1670dc5f92bb016ad5ff599c4f10b734d4c8182ec59"
+}, {
+  "index" : 3,
+  "timestamp" : 1791884392496,
+  "url" : "https://example.org",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "a84d527ce4c1d2a6e30ec1670dc5f92bb016ad5ff599c4f10b734d4c8182ec59",
+  "hash" : "dc7d15bdaa8251698c144c979011952e561debe2210c0a95c533ce0098658a4d"
+}, {
+  "index" : 4,
+  "timestamp" : 1791884415476,
+  "url" : "https://example.net",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "dc7d15bdaa8251698c144c979011952e561debe2210c0a95c533ce0098658a4d",
+  "hash" : "7a19c99b53062f6362148fea7e388c3b42b6200f95b9f3876cfbc0a3bc14de01"
+}, {
+  "index" : 5,
+  "timestamp" : 1791885805041,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "7a19c99b53062f6362148fea7e388c3b42b6200f95b9f3876cfbc0a3bc14de01",
+  "hash" : "4c94d5968745743065e3efcf8176e62ddff5b356b6c6b54f02b26af33268a84c"
+}, {
+  "index" : 6,
+  "timestamp" : 1791890285081,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "4c94d5968745743065e3efcf8176e62ddff5b356b6c6b54f02b26af33268a84c",
+  "hash" : "f42127e4ffc8b944505d1c8a74f5019fbb2324c8fb9aa5781e7f4be1bfa0df47"
+}, {
+  "index" : 7,
+  "timestamp" : 1791892102455,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "f42127e4ffc8b944505d1c8a74f5019fbb2324c8fb9aa5781e7f4be1bfa0df47",
+  "hash" : "7b92082f0cc3274290f6b666830967d91875063f43369657735d66a5a081ccb2"
+}, {
+  "index" : 8,
+  "timestamp" : 1791892941904,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "7b92082f0cc3274290f6b666830967d91875063f43369657735d66a5a081ccb2",
+  "hash" : "30169a53e427f72cc153b5cbc25fefe97292c0d54e86bea888b0f97c240afd39"
+}, {
+  "index" : 9,
+  "timestamp" : 1791893581764,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "30169a53e427f72cc153b5cbc25fefe97292c0d54e86bea888b0f97c240afd39",
+  "hash" : "b745beb63378227c492027f72ec6631ce6a21c4cedbc2fd7cda433518ae2522e"
+}, {
+  "index" : 10,
+  "timestamp" : 1791893656094,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "b745beb63378227c492027f72ec6631ce6a21c4cedbc2fd7cda433518ae2522e",
+  "hash" : "386b34e1920469ebd33df30a0b263b224aaff79653e2a3c77a5ac4cfb712cc47"
+}, {
+  "index" : 11,
+  "timestamp" : 1791893658366,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "386b34e1920469ebd33df30a0b263b224aaff79653e2a3c77a5ac4cfb712cc47",
+  "hash" : "67f778f7230b5e51599f8976353df361283d61f23fcc4f26087dafb67a40d320"
+}, {
+  "index" : 12,
+  "timestamp" : 1791893763065,
+  "url" : "example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "67f778f7230b5e51599f8976353df361283d61f23fcc4f26087dafb67a40d320",
+  "hash" : "86a39d9745285002c61dae13b0cc6afb50438c4121d2e1416fe235efa304ebe3"
+}, {
+  "index" : 13,
+  "timestamp" : 1791893774022,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "86a39d9745285002c61dae13b0cc6afb50438c4121d2e1416fe235efa304ebe3",
+  "hash" : "1e71976fd1e186126880aa2485b21dc2952cf96be160059bf2abbbb13147ee91"
+}, {
+  "index" : 14,
+  "timestamp" : 1791896243391,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "1e71976fd1e186126880aa2485b21dc2952cf96be160059bf2abbbb13147ee91",
+  "hash" : "efa7642174215369904bf3d9d6ea3692e35172337326e829da29096ef5078e48"
+}, {
+  "index" : 15,
+  "timestamp" : 1791990958099,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "efa7642174215369904bf3d9d6ea3692e35172337326e829da29096ef5078e48",
+  "hash" : "a8d8dd7cded538c0cd7bbe1836b0e24fead2037b805836c0826316deaf1de942"
+}, {
+  "index" : 16,
+  "timestamp" : 1792038662828,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "a8d8dd7cded538c0cd7bbe1836b0e24fead2037b805836c0826316deaf1de942",
+  "hash" : "447f6bcdfc650164e370360296d00d710ac1134f671e4e64f211779cd635d813"
+}, {
+  "index" : 17,
+  "timestamp" : 1792682820114,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "447f6bcdfc650164e370360296d00d710ac1134f671e4e64f211779cd635d813",
+  "hash" : "d531ce03bcc285a72ceef751217fcaeb8bc376a2dd4def61000dca2d3da82ec8"
+}, {
+  "index" : 18,
+  "timestamp" : 1792683430460,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "d531ce03bcc285a72ceef751217fcaeb8bc376a2dd4def61000dca2d3da82ec8",
+  "hash" : "ea72393d13c8720d5cacb668bc8fc68ba6273ba02caaa53291d9e787d482bf22"
+}, {
+  "index" : 19,
+  "timestamp" : 1792685851267,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "previousHash" : "ea72393d13c8720d5cacb668bc8fc68ba6273ba02caaa53291d9e787d482bf22",
+  "hash" : "23dd93347e9ca43257001dcac171f8579282d49323a8237683271e65713777f2"
+}, {
+  "index" : 20,
+  "timestamp" : 1792691806404,
+  "url" : "https://example.com/login/verify-account",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "previousHash" : "23dd93347e9ca43257001dcac171f8579282d49323a8237683271e65713777f2",
+  "hash" : "02e5bacacd56f2f35d531a5b9d954cdb846e868cf160fad1cd2a406d42a94125"
+}, {
+  "index" : 21,
+  "timestamp" : 1792691825038,
+  "url" : "http://example.com/account/update-password",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 100.0,
+  "previousHash" : "02e5bacacd56f2f35d531a5b9d954cdb846e868cf160fad1cd2a406d42a94125",
+  "hash" : "5219bf45441b1abb76944798c0d4376dc8503d9322118129e2e67c1343819465"
+}, {
+  "index" : 22,
+  "timestamp" : 1792691835155,
+  "url" : "https://example.com/secure/bank-login",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 98.0,
+  "previousHash" : "5219bf45441b1abb76944798c0d4376dc8503d9322118129e2e67c1343819465",
+  "hash" : "172f550ba93a7f8d3204e9593c87fa02d1c57f020a9e4ad26b7df1d87a1e3953"
+}, {
+  "index" : 23,
+  "timestamp" : 1792691849036,
+  "url" : "http://example.com/verify/confirm-payment",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 100.0,
+  "previousHash" : "172f550ba93a7f8d3204e9593c87fa02d1c57f020a9e4ad26b7df1d87a1e3953",
+  "hash" : "05022e3af35b108d295a94e4657ba1525d13c8a8dc2c5d0f23c591416b5cd80e"
+}, {
+  "index" : 24,
+  "timestamp" : 1792691858423,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "previousHash" : "05022e3af35b108d295a94e4657ba1525d13c8a8dc2c5d0f23c591416b5cd80e",
+  "hash" : "0dac8e6ed4accadc0eda2b8d17610149e69df84fa4a20f542e69488195192fe7"
+}, {
+  "index" : 25,
+  "timestamp" : 1792692703422,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "previousHash" : "0dac8e6ed4accadc0eda2b8d17610149e69df84fa4a20f542e69488195192fe7",
+  "hash" : "5642a443537896c618eb745604fa4a9229d6c88cdf708554f4cf06394d57c46f"
+}, {
+  "index" : 26,
+  "timestamp" : 1792692746090,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "previousHash" : "5642a443537896c618eb745604fa4a9229d6c88cdf708554f4cf06394d57c46f",
+  "hash" : "653d6e26153fd5af7e7a7842b5022e486ef0aa6f0fb7b5619e765f0f96d8196f"
+}, {
+  "index" : 27,
+  "timestamp" : 1792738384715,
+  "url" : "http://example.com/secure-page/safe-login",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 91.0,
+  "previousHash" : "653d6e26153fd5af7e7a7842b5022e486ef0aa6f0fb7b5619e765f0f96d8196f",
+  "hash" : "4a31a38684145be898ae73eaea60c6f521eb9dbed6c441c09599802323649d1a"
+} ]

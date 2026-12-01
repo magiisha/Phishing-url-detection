@@ -1,0 +1,271 @@
+[ {
+  "id" : 1,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-13T12:51:25.639495700Z"
+}, {
+  "id" : 2,
+  "url" : "https://www.wikipedia.org",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-13T12:51:42.259155900Z"
+}, {
+  "id" : 3,
+  "url" : "https://www.wikipedia.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-13T12:51:48.224558Z"
+}, {
+  "id" : 4,
+  "url" : "http://www.wikipedia.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 33.77973660326602,
+  "timestamp" : "2026-10-13T12:51:55.462533Z"
+}, {
+  "id" : 5,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-13T12:57:23.384863800Z"
+}, {
+  "id" : 6,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-14T15:15:58.069284900Z"
+}, {
+  "id" : 7,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-14T15:17:09.545114700Z"
+}, {
+  "id" : 8,
+  "url" : "http://example.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-15T04:30:12.023308200Z"
+}, {
+  "id" : 9,
+  "url" : "http://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 28.155240308852843,
+  "timestamp" : "2026-10-15T04:30:30.154849900Z"
+}, {
+  "id" : 10,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T04:30:40.273883700Z"
+}, {
+  "id" : 11,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T04:30:42.090719800Z"
+}, {
+  "id" : 12,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-15T04:31:02.822534500Z"
+}, {
+  "id" : 13,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T05:23:59.945449300Z"
+}, {
+  "id" : 14,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T06:00:24.123644Z"
+}, {
+  "id" : 15,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T06:03:50.631755100Z"
+}, {
+  "id" : 16,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T06:07:17.384444500Z"
+}, {
+  "id" : 17,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-15T06:28:42.660721400Z"
+}, {
+  "id" : 18,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-22T15:26:59.758829200Z"
+}, {
+  "id" : 19,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-22T15:37:10.169867800Z"
+}, {
+  "id" : 20,
+  "url" : "https://example.com",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 87.95642135642136,
+  "timestamp" : "2026-10-22T16:17:30.941778100Z"
+}, {
+  "id" : 21,
+  "url" : "https://example.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T17:51:21.629526200Z"
+}, {
+  "id" : 22,
+  "url" : "http://example.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T17:52:01.688698200Z"
+}, {
+  "id" : 23,
+  "url" : "http://example.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T17:52:05.266369Z"
+}, {
+  "id" : 24,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-22T17:55:28.017072600Z"
+}, {
+  "id" : 25,
+  "url" : "https://www.wikipedia.org",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-22T17:55:42.696696800Z"
+}, {
+  "id" : 26,
+  "url" : "https://www.wikipedia.org",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-22T17:55:44.530368100Z"
+}, {
+  "id" : 27,
+  "url" : "https://www.wikipedia.org",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-22T17:55:45.462398200Z"
+}, {
+  "id" : 28,
+  "url" : "https://www.microsoft.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 4.019230769230769,
+  "timestamp" : "2026-10-22T17:56:02.780273200Z"
+}, {
+  "id" : 29,
+  "url" : "https://www.github.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-22T17:56:15.795545600Z"
+}, {
+  "id" : 30,
+  "url" : "https://www.python.org",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-22T17:56:31.189007500Z"
+}, {
+  "id" : 31,
+  "url" : "https://example.com/login/verify-account",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "timestamp" : "2026-10-22T17:56:46.375497700Z"
+}, {
+  "id" : 32,
+  "url" : "http://example.com/account/update-password",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 100.0,
+  "timestamp" : "2026-10-22T17:57:05.011793600Z"
+}, {
+  "id" : 33,
+  "url" : "https://example.com/secure/bank-login",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 98.0,
+  "timestamp" : "2026-10-22T17:57:15.064212900Z"
+}, {
+  "id" : 34,
+  "url" : "http://example.com/verify/confirm-payment",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 100.0,
+  "timestamp" : "2026-10-22T17:57:29.014349900Z"
+}, {
+  "id" : 35,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "timestamp" : "2026-10-22T17:57:38.395903400Z"
+}, {
+  "id" : 36,
+  "url" : "https://www.nasa.gov",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 9.761904761904763,
+  "timestamp" : "2026-10-22T18:00:33.942138800Z"
+}, {
+  "id" : 37,
+  "url" : "https://www.nasa.gov",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 9.761904761904763,
+  "timestamp" : "2026-10-22T18:10:58.928541900Z"
+}, {
+  "id" : 38,
+  "url" : "http://bxvyasdjc.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T18:11:20.486406300Z"
+}, {
+  "id" : 39,
+  "url" : "http://bxvyasdjc.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T18:11:22.283009700Z"
+}, {
+  "id" : 40,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "timestamp" : "2026-10-22T18:11:43.400513500Z"
+}, {
+  "id" : 41,
+  "url" : "https://example.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 0.0,
+  "timestamp" : "2026-10-22T18:12:04.898386900Z"
+}, {
+  "id" : 42,
+  "url" : "https://example.com/signin/credential-update",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 96.0,
+  "timestamp" : "2026-10-22T18:12:26.068136500Z"
+}, {
+  "id" : 43,
+  "url" : "https://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 6.024917345374776,
+  "timestamp" : "2026-10-23T06:51:46.950118300Z"
+}, {
+  "id" : 44,
+  "url" : "http://www.google.com",
+  "prediction" : "LEGITIMATE",
+  "phishingProbability" : 28.155240308852843,
+  "timestamp" : "2026-10-23T06:52:27.051612Z"
+}, {
+  "id" : 45,
+  "url" : "http://example.com/secure-page/safe-login",
+  "prediction" : "PHISHING",
+  "phishingProbability" : 91.0,
+  "timestamp" : "2026-10-23T06:53:04.678864400Z"
+} ]
